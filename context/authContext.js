@@ -1,6 +1,6 @@
 import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "firebase/auth";
 import { createContext, useContext, useEffect, useState } from "react";
-import { auth, db } from "../FirebaseConfig";
+import { auth, db } from "../FirebaseConfig.js";
 import { doc, setDoc, updateDoc ,getDoc} from "firebase/firestore";
 
 
